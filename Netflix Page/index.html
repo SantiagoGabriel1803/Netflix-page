@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Netflix</title>
+</head>
+<body>
+    <main>
+        <header>
+            <a href="#" class="logo"><img src="img/Imagen1.png" alt="Logo de Netflix"></a>
+        <ul class="navigation">
+            <li><a href="#">Home</a></li>
+            <li><a href="#">TV Shows</a></li>
+            <li><a href="#">Movies</a></li>
+            <li><a href="#">Latest</a></li>
+            <li><a href="#">My list</a></li>
+        </ul>
+        <div class="search">
+            <input type="text" placeholder="Search">
+        </div>
+        </header>
+            <section class="banner">
+                <img src="img/stranger-things-series-mas-populares-netflix_98.webp" alt="personaje" class="imagenbanner">
+                <span class="sombraImg"></span>
+                    <div class="content">
+                        <img src="img/Stranger_Things_29.webp" alt="" class="movieTitle">
+                       <h4>
+                        <span>2025</span>
+                        <span><i>+14</i></span>
+                        <span>5 Temps</span>
+                        <span>Serie</span>
+                    </h4>
+                    <p>
+                        Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptatibus, consectetur atque quam pariatur dicta et eos iusto quibusdam minima officiis numquam iste tempore. Perferendis a atque blanditiis, nulla tempore eius!
+                    </p>
+                    <div class="buttons">
+                        <a href="#">Play</a>
+                        <a href="#">My list</a>
+                    </div>
+                    </div>
+                <a href="#" class="play" onclick="toggleVideo();"><img src="img/play.png"
+                 alt="">Watch Trailer</a>
+            </section>
+            <section class="trailer">
+                <video src="img/Stranger Things 5  Avance oficial  Netflix.mp4" controls="true"></video>
+                <img src="img/close xd.png" alt="" class="close"
+                onclick="toggleVideo();">
+            </section>
+    </main>
+    <script>
+       function toggleVideo(){
+        const trailer= document.querySelector(".trailer");
+        const video = document.querySelector("video");
+        trailer.classList.toggle("active");
+        video.currentTime=0;
+        video.pause();
+       } 
+    </script>
+    
+</body>
+</html>
